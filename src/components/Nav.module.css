@@ -1,0 +1,46 @@
+/* 导航栏容器 - 粉白可爱风 */
+.nav {
+  background-color: #fde2e4; /* 软萌樱花粉底色 */
+  border-radius: 12px; /* 更大圆角更可爱 */
+  padding: 0 20px;
+  box-shadow: 0 2px 8px rgba(255, 182, 193, 0.2); /* 粉色柔化阴影 */
+  border: 2px solid #f8c8dc; /* 浅粉描边，更有chiikawa感 */
+}
+
+.navList {
+  display: flex;               /* 使用 Flexbox 水平排列导航项 */
+  list-style: none;
+  gap: 10px;                   /* 项目间距 */
+  flex-wrap: wrap;             /* 移动端换行 */
+}
+
+.navList li a {                
+  display: inline-block;
+  padding: 15px 20px;
+  color: #5a4a42; /* 温柔深棕文字，不刺眼 */
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  border-radius: 8px;
+}
+
+/* 悬停+激活状态：粉白撞色，软萌感拉满 */
+.navList li a:hover,   
+.navList li a.active {
+  background-color: #fff0f3; /* 奶白浅粉高亮 */
+  color: #d67097; /* 温柔粉紫文字 */
+  border: 1px solid #f8c8dc;
+  transform: translateY(-2px); /* 轻微上浮，更灵动 */
+}
+
+/* 移动端：导航项可能占满宽度 */
+@media (max-width: 480px) {
+  .navList {
+    flex-direction: column;
+    gap: 5px;
+  }
+  .navList li a {
+    display: block;
+    text-align: center;
+  }
+}

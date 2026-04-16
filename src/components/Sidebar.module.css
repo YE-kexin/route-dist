@@ -1,0 +1,116 @@
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.widget {
+  background: #fffcfc; /* 超软奶白色 */
+  padding: 20px;
+  border-radius: 14px; /* 大圆角更可爱 */
+  box-shadow: 0 2px 12px rgba(253, 226, 228, 0.25);
+  border: 2px solid #fadadd; /* 浅粉色边框 */
+}
+
+.widget h3 {
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #f4aebd; /* 可爱粉色下划线 */
+  color: #5a4a42; /* 温柔咖啡色文字 */
+}
+
+.authorInfo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 10px;
+}
+
+.avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: 3px solid #f4aebd; /* 头像边框变粉色 */
+}
+
+.socialLinks {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.socialLinks a {
+  display: inline-block;
+  padding: 8px 15px;
+  background: #f4aebd; /* 粉色按钮 */
+  color: #fff;
+  text-decoration: none;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  transition: all 0.2s ease;
+}
+
+.socialLinks a:hover {
+  background: #f09fb0;
+  transform: translateY(-1px);
+}
+
+.ctaWidget {
+  background: #fff5f7;
+  border: 2px solid #fadadd;
+}
+
+.subscribeForm {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.subscribeForm input {
+  padding: 10px;
+  border: 1px solid #fadadd;
+  border-radius: 8px;
+  font-size: 1rem;
+  background: #fff;
+  color: #5a4a42;
+}
+
+.subscribeForm button {
+  padding: 10px;
+  background: #f8a5b8; /* 订阅按钮可爱粉色 */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.subscribeForm button:hover {
+  background: #f591a8;
+  transform: translateY(-1px);
+}
+
+.partners {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+.partners img {
+  max-width: 100%;
+  height: auto;
+  border: 1px solid #fadadd;
+  border-radius: 8px;
+}
+
+/* 移动端调整 */
+@media (max-width: 768px) {
+  .sidebar {
+    gap: 15px;
+  }
+}

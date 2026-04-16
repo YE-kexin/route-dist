@@ -1,0 +1,32 @@
+.header {
+  background: linear-gradient(135deg, #e8e1f5 0%, #f2e8f5 100%);
+  color: #5a4b6b;
+  padding: 30px 20px;
+  border-radius: 14px;
+  text-align: center;
+  box-shadow: 0 2px 12px rgba(173, 154, 196, 0.18);
+  border: 2px solid #d4c5e3;
+}
+
+.header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  letter-spacing: -0.5px;
+  color: #9376b1;
+}
+
+.header p {
+  font-size: 1.2rem;
+  opacity: 0.9;
+  color: #736288;
+}
+
+/* 移动端微调 */
+@media (max-width: 768px) {
+  .header h1 {
+    font-size: 2rem;
+  }
+  .header p {
+    font-size: 1rem;
+  }
+}

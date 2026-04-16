@@ -1,0 +1,19 @@
+.footer {
+  background-color: #fde2e4;
+  color: #80656d;
+  text-align: center;
+  padding: 20px;
+  border-radius: 12px;
+  font-size: 0.9rem;
+  border: 2px solid #fadadd;
+}
+
+.footer a {
+  color: #d67097;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+  color: #f09fb0;
+}
